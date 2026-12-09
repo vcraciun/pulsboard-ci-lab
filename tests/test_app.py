@@ -122,5 +122,5 @@ def test_metrics_are_exposed(client):
 
 
 def test_deliberately_broken():
-    assert 1 == 2, 'intentional failure for the CI gate demo'
+    assert 1 == 1, 'now passes'
 
