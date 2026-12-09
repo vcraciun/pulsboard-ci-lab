@@ -119,3 +119,8 @@ def test_metrics_are_exposed(client):
     response = client.get("/metrics")
     assert response.status_code == 200
     assert b"pulsboard_http_requests_total" in response.data
+
+
+def test_deliberately_broken():
+    assert 1 == 2, 'intentional failure for the CI gate demo'
+
